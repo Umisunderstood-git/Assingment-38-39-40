@@ -1,0 +1,15 @@
+In dataset does the studying hours increase the chance of passing?
+The box and whisker plot has showed a clear distribution, where the passed students clearly show the 
+hours of studying to be more than 4 hours. 
+4 hours is a overlapping area where its seen that there are both passed and failed category of students
+but more than 4 shows a clear idea.
+
+
+In dataset does atttendance influence final result ?
+The same box and whsker plot showed clear distinguish where passed students have a higher attendance of atleast 75 percent, this point is also 
+overlapping with the failed students
+
+
+What does the histogram of study hours show?
+Histogram has bin values that means the value in ranges on is x-axis, we took study hours on x axis, 
+which was aranged in ranges, it showed the maximum students were studying in 1 to 2.5 hours and 6 to 7.5 hours
